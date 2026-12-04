@@ -469,3 +469,4 @@ function drawCell(x, y, color) {
 clearGameTimers();
 gameRunning = false;
 showScreen(welcomeScreen);
+// Game instruction: Reach the exit without hitting maze walls.

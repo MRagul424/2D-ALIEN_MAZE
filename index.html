@@ -13,6 +13,7 @@
 
     <h1>👽 ALIEN MAZE</h1>
     <p>Escape the Alien Maze and reach the exit!</p>
+
     <section id="welcome-screen" class="screen">
         <div class="welcome-icon">👾</div>
         <h2>Welcome to Alien Maze</h2>
@@ -24,12 +25,13 @@
         <h2>Select Your Level</h2>
         <p>Use Arrow Keys to move your player.</p>
         <p>Choose your challenge</p>
-        
+
         <div class="level-options">
             <div class="level-card">
                 <h3>🌌 LEVEL 1</h3>
                 <p>Beginner Maze</p>
                 <p>Learn to navigate and escape.</p>
+                <p>Level 1: Basic Alien Maze</p>
                 <button onclick="startGame(1)">PLAY LEVEL 1</button>
             </div>
 
@@ -37,6 +39,7 @@
                 <h3>👽 LEVEL 2</h3>
                 <p>Alien Challenge</p>
                 <p>Escape before the countdown ends.</p>
+                <p>Level 2: Advanced Shifting Maze</p>
                 <button onclick="startGame(2)">PLAY LEVEL 2</button>
             </div>
         </div>
@@ -73,7 +76,6 @@
 
         <p class="controls">🎮 Move: Arrow Keys / WASD / Touch Buttons</p>
 
-        <!-- TOUCH CONTROLS -->
         <div class="touch-controls">
             <button class="move-btn up" onclick="movePlayer(0,-1)">▲</button>
 
